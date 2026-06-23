@@ -1,0 +1,26 @@
+<!doctype html>
+<html>
+  <head>
+    <link rel="stylesheet" href="css/main.css">
+  </head>
+  <body>
+  
+  <div class="keyring">
+    <img id="ramets_key" src="images/ramets_key.png" class="key">
+    <img id="gold_key" src="images/gold_key.png" class="key">
+    <img id="shurlock_key" src="images/shurlock_key.png" class="key">
+  </div>
+
+   <audio loop id="jingle">
+      <source src="audio/key_jingle.mp3" type="audio/mp3">
+    </audio>
+
+  <script>
+    window.onload = function() {
+      var audio = document.getElementById("jingle");
+      audio.volume = 0.25;
+      audio.play();
+    };
+  </script>
+  </body>
+</html>

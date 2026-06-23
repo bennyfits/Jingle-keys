@@ -1,0 +1,93 @@
+* {
+  border: 0;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.keyring {
+  position: relative;
+  top: -50px;
+  height: 750px;
+  width: 450px;
+  transform: translateY(-50px);
+  margin: 0 auto;
+  animation: keyring 0.5s ease-in-out infinite;
+}
+.keyring:before, .keyring:after {
+  display: block;
+  content: "";
+  width: 150px;
+  height: 300px;
+  position: absolute;
+  top: -115px;
+  left: 100px;
+}
+.keyring:before {
+  background: url("../images/ring_front.png") bottom left no-repeat;
+  background-size: cover;
+  z-index: 110;
+}
+.keyring:after {
+  background: url("../images/ring_rear.png") bottom left no-repeat;
+  background-size: cover;
+  z-index: 10;
+}
+.keyring .key {
+  position: absolute;
+  left: 100px;
+  height: 300px;
+  transform: translateY(150px);
+  z-index: 100;
+}
+.keyring #shurlock_key {
+  left: 95px;
+  transform: translateY(150px) rotate(45deg);
+  transform-origin: center 25px;
+  animation: shurlock 0.75s ease-in-out infinite;
+}
+.keyring #gold_key {
+  left: 95px;
+  transform: translateY(150px) rotate(-45deg);
+  transform-origin: center 25px;
+  animation: gold 0.957s ease-in-out infinite;
+}
+.keyring #ramets_key {
+  left: 95px;
+  transform: translateY(150px) rotate(52deg);
+  transform-origin: center 25px;
+  animation: ramets 0.5s ease-in-out infinite;
+}
+
+@keyframes keyring {
+  0%, 100% {
+    transform: translateY(-50px);
+  }
+  50% {
+    transform: translateY(100px);
+  }
+}
+@keyframes gold {
+  50% {
+    transform: translateY(150px) rotate(45deg);
+  }
+  0% {
+    transform: translateY(150px) rotate(-45deg);
+  }
+}
+@keyframes ramets {
+  0% {
+    transform: translateY(150px) rotate(52deg);
+  }
+  50% {
+    transform: translateY(150px) rotate(-52deg);
+  }
+}
+@keyframes shurlock {
+  0% {
+    transform: translateY(150px) rotate(45deg);
+  }
+  50% {
+    transform: translateY(150px) rotate(-45deg);
+  }
+}
